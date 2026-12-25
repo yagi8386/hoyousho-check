@@ -15,19 +15,19 @@ SLACK_WEBHOOK_URL = os.getenv("SLACK_WEBHOOK_URL")
 
 # ====== 保養所URL ======
 URLS = {
-    "熱海": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUVETnpJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
-    "横須賀": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUlETnpJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",    
-    "ラビスタ熱海": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUlUTzFJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
+    "熱海": "https://as.its-kenpo.or.jp/apply/empty_new?s=eFF6TXkwRFpwWlNaMUpIZDlrSGR3MVdabU1qWWlWV1pqaHpNeVVHT2xKek5tUkdONFl6TmpWek1paGpaelFHT21sVFpqQkRNeVEyWTNVRE9sTmpZelFUWXcwamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
+    "横須賀": "https://as.its-kenpo.or.jp/apply/empty_new?s=eVF6TXkwRFpwWlNaMUpIZDlrSGR3MVdabU1UT3dJbVp4a1RZeVVqWjVVV014TVdNeEF6TmxKVFoxSURNbGhUTTNJbU5oTkdPNWNqWjNZek56Y1RaNVVETmsxamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",    
+    "ラビスタ熱海": "https://as.its-kenpo.or.jp/apply/empty_new?s=eWtUTnkwRFpwWlNaMUpIZDlrSGR3MVdabUlUWXhFMk1pVmpOeGtqWjJRall3VVdOd1lUTnljRE93QXpZbU5XTTJNR09tRkRPMlFtWmtaR09oQmpaelVtWWkxamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
     #"鎌倉": "https://as.its-kenpo.or.jp/apply/empty_new?s=PT1BTXdrVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
     #"赤沢温泉": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUlUTTBJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
     #"山梨フルーツパーク": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUl6TTJJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
-    "蓼科": "https://as.its-kenpo.or.jp/apply/empty_new?s=PVVUTXlFVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
+    "蓼科": "https://as.its-kenpo.or.jp/apply/empty_new?s=MUVqTXgwRFpwWlNaMUpIZDlrSGR3MVdabVVEWmhWbU53Y1RNd0FETzNVRE0xTUdNaGhqTmxWMk54UUdaME1qTTFNall3QXpZelFHT21GelkySVdaeklUTjEwamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
     #"軽井沢マリオット": "https://as.its-kenpo.or.jp/apply/empty_new?s=PU1UTTBJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
     #"浜名湖": "https://as.its-kenpo.or.jp/apply/empty_new?s=PVV6TjNFVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
-    "鮨一新": "https://as.its-kenpo.or.jp/apply/restaurant_empty_new?s=PWd6TXdJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
+    "鮨一新": "https://as.its-kenpo.or.jp/apply/restaurant_empty_new?s=NE1ETXkwRFpwWlNaMUpIZDlrSGR3MVdabUlXTm1GalprSnpOaWx6TWxWalozUTJZbFpUTWtSalkwRURPeGdqTWxSbVp3WUdOaGhETW1WVE5pTjJNelVXWnkwamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
     #"鬼怒川": "https://as.its-kenpo.or.jp/apply/empty_new?s=PU1UTzFJVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
-    "和奏林": "https://as.its-kenpo.or.jp/apply/empty_new?s=PT1RTzFjVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
-    "館山": "https://as.its-kenpo.or.jp/apply/empty_new?s=PT1RTTJjVFBrbG1KbFZuYzAxVFp5Vkhkd0YyWWZWR2JuOTJiblpTWjFKSGQ5a0hkdzFXWg%3D%3D",
+    "和奏林": "https://as.its-kenpo.or.jp/apply/empty_new?s=PWtUTjMwRFpwWlNaMUpIZDlrSGR3MVdabUVUTXhJR1oyTURPaFZUWTNRRE5qUnpZaEZHTm1CVFpqSm1OMVlqTjJRRE9tbGpOMlFqWm1CVE5taERNNU1qWXowamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
+    "館山": "https://as.its-kenpo.or.jp/apply/empty_new?s=PUVqTjMwRFpwWlNaMUpIZDlrSGR3MVdabVFUTmxWalkxUXpOeFVXTjRjak4zY3pZNU1ET2hGellqSkRNMmdUWTJRak4yUURPNGtEWnlRVFp5WVRaakpHWmoxamJ2bEdkaE5XYW1sbWNsWjNYNVJYYXNsbVloeFdhaFpYWQ%3D%3D",
 }
 
 OK_KEYWORDS = ["空き部屋がございません"]
